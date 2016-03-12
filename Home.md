@@ -18,11 +18,12 @@ The same component can be used as the slideshow component by simply making the r
 
 http://postimg.org/image/6sqr9wi9v/
 
-Currently, The pages and the slides does not have full control through the functions of the component. However these functions will be added in the future releases.
+Currently, The pages and the slides do not have full control through the functions of the component. However these functions will be added in the future releases.
 
 Custom radio buttons are used as tracking controls in the slides and these are not coming as part of out of box solution and can be used if required.
 
 Please refer the following screenshots below on the same.
 
 http://postimg.org/image/rnorv4d61/
+
 Fig: Custom Radio buttons embedded as tracker controls
